@@ -25,4 +25,4 @@ async function main() {
 main();
 ```
 
-## [All Endpoints](https://github.com/kbaraniak/librus-api-rewrited/wiki/API-Endpoints)
+## [All Endpoints (click here)](https://github.com/kbaraniak/librus-api-rewrited/wiki/API-Endpoints)
