@@ -1,4 +1,4 @@
-## How to use Library
+## How to use library
 ```js
 const { LibrusAPI } = require("librus-api-rewrited");
 const librusApi = new LibrusAPI();
